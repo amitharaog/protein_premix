@@ -1,0 +1,6 @@
+{"name": "Simple Chocolate Fudge, lean whey (adjusted from the kit's Simple Chocolate Fudge)",
+ "note": "Founder request, 18 Nov 2026: cut WPC80 from 36 g to cut cost. Kitchen trial only; never public. MPC70 added as the water-holding protein (formulation_notes f2, Tip 2); rice flour brings flours to about a third (f6); soda added for cocoa (Tip 7). Still a short list: 11 items.",
+ "items": [{"id": "wpc80", "grams": 14}, {"id": "mpc70", "grams": 9}, {"id": "almond_flour", "grams": 10}, {"id": "rice_flour", "grams": 10},
+           {"id": "cocoa", "grams": 8}, {"id": "erythritol", "grams": 6}, {"id": "baking_powder", "grams": 2}, {"id": "baking_soda", "grams": 0.2},
+           {"id": "xanthan", "grams": 0.2}, {"id": "salt", "grams": 0.2}, {"id": "stevia", "grams": 0.05}],
+ "liquid": {"id": "milk_toned", "ml": 55}}
