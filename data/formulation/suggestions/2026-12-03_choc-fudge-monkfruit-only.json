@@ -1,0 +1,6 @@
+{"name": "Chocolate fudge, monkfruit blends only (no sugar)",
+ "note": "Founder request, 3 Dec 2026: fudgy, gooey chocolate fudge mug cake from the founder's pantry (yeast protein, milk powder, almond, oat, maida). Add hot water only. Kitchen trial only; never public. Lower baking powder than a cake (1.5 g) for a dense, fudgy crumb; fat comes from almond flour, whole milk powder and cocoa because no oil is added at home.",
+ "items": [{"id": "yeast_protein", "grams": 12}, {"id": "wmp", "grams": 8}, {"id": "almond_flour", "grams": 8}, {"id": "oat_flour", "grams": 6},
+           {"id": "maida", "grams": 5}, {"id": "cocoa", "grams": 8}, {"id": "allulose_monk", "grams": 7}, {"id": "erythritol_monk", "grams": 5},
+           {"id": "baking_powder", "grams": 1.5}, {"id": "baking_soda", "grams": 0.2}, {"id": "salt", "grams": 0.3}, {"id": "vanilla", "grams": 0.3}],
+ "liquid": {"id": "water", "ml": 50}}

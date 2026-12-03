@@ -23,7 +23,7 @@ SEED = os.path.join(FORM, "seed")
 
 PROTEIN_RDA_G = 54  # ICMR-NIN 2020, per the build kit's COMPLIANCE.md
 WHEY = {"wpc80", "wpi90"}
-WATER_HOLDING = {"casein", "mpc70", "smp"}
+WATER_HOLDING = {"casein", "mpc70", "smp", "wmp"}
 STRUCTURAL_KINDS = {"protein", "flour", "leavening", "binder"}
 REF_SERVE_G = 55  # Tips 7 and 8 are written per 50-60 g of mix
 WET = {"milk_toned", "water", "egg", "ghee", "oil"}  # added at home, so outside the dry-mix ratios
