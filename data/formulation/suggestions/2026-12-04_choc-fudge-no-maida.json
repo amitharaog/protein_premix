@@ -1,0 +1,6 @@
+{"name": "Chocolate fudge, no maida (sugar + allulose-monkfruit)",
+ "note": "Founder request, 4 Dec 2026: remove maida. Oat flour takes its place, psyllium binds without gluten (formulation_notes Tip 8). Oats are not gluten-free unless certified, so no gluten-free claim. Kitchen trial only; never public.",
+ "items": [{"id": "yeast_protein", "grams": 12}, {"id": "wmp", "grams": 8}, {"id": "almond_flour", "grams": 8}, {"id": "oat_flour", "grams": 10},
+           {"id": "cocoa", "grams": 8}, {"id": "sugar", "grams": 6}, {"id": "allulose_monk", "grams": 6}, {"id": "psyllium", "grams": 1},
+           {"id": "baking_powder", "grams": 1.5}, {"id": "baking_soda", "grams": 0.2}, {"id": "salt", "grams": 0.3}, {"id": "vanilla", "grams": 0.3}],
+ "liquid": {"id": "water", "ml": 55}}
