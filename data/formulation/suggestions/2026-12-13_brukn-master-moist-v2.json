@@ -1,0 +1,6 @@
+{"name": "BRUKN master v2: moister chocolate fudge (fix for 'a little dry')",
+ "note": "Founder request, 13 Dec 2026: tasters said a little dry. Changes vs 6 Dec master: yeast protein 12->10, milk powder 8->10 (more water-holding milk protein), almond flour 8->10 (fat), oat flour 10->8 (absorbs less water), sugar 6->4 and allulose 6->8 (allulose holds moisture), +4 g coconut milk powder (fat, no added liquid), water 50->60 ml. Kitchen trial only; never public.",
+ "items": [{"id": "yeast_protein", "grams": 10}, {"id": "wmp", "grams": 10}, {"id": "almond_flour", "grams": 10}, {"id": "oat_flour", "grams": 8},
+           {"id": "cocoa", "grams": 8}, {"id": "allulose_monk", "grams": 8}, {"id": "sugar", "grams": 4}, {"id": "coconut_milk_powder", "grams": 4},
+           {"id": "xanthan", "grams": 0.2}, {"id": "baking_powder", "grams": 1.5}, {"id": "baking_soda", "grams": 0.2}, {"id": "salt", "grams": 0.3}, {"id": "vanilla", "grams": 0.3}],
+ "liquid": {"id": "water", "ml": 60}}
