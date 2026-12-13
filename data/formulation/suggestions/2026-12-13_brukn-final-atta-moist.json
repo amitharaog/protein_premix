@@ -1,0 +1,6 @@
+{"name": "BRUKN final (whole wheat atta): moisture tweak, same ingredients",
+ "note": "Founder, 13 Dec 2026: final recipe uses whole wheat flour (atta) in place of maida; ingredients are fixed. Tasters said a little dry, so only grams and water change: yeast protein 12->10, milk powder 8->10, almond flour 8->10, oat flour 6->5, atta 5 (kept), allulose-monkfruit 6->8, sugar 6->4, water 50->60 ml. Kitchen trial only; never public.",
+ "items": [{"id": "yeast_protein", "grams": 10}, {"id": "wmp", "grams": 10}, {"id": "almond_flour", "grams": 10}, {"id": "oat_flour", "grams": 5},
+           {"id": "maida", "grams": 5}, {"id": "cocoa", "grams": 8}, {"id": "allulose_monk", "grams": 8}, {"id": "sugar", "grams": 4},
+           {"id": "baking_powder", "grams": 1.5}, {"id": "baking_soda", "grams": 0.2}, {"id": "salt", "grams": 0.3}, {"id": "vanilla", "grams": 0.3}],
+ "liquid": {"id": "water", "ml": 60}}
