@@ -23,8 +23,10 @@ export function WaitlistForm({ copy, live }: { copy: Copy; live: boolean }) {
     e.preventDefault();
     if (!live || state === "sending") return;
     setState("sending");
+    // Keep the link's tracking tags (a poster QR, a Reel) so the board can tell campaigns apart; plain visits stay "launch".
+    const tags = Object.fromEntries([...new URLSearchParams(window.location.search)].filter(([k]) => k.startsWith("utm_")));
     const r = await joinWaitlist({
-      email, phone, consent, whatsappOptin: Boolean(phone.trim()), website, utm: { utm_source: "launch" },
+      email, phone, consent, whatsappOptin: Boolean(phone.trim()), website, utm: { utm_source: "launch", ...tags },
     }).catch(() => ({ ok: false as const, errors: { _: "Something went wrong. Try again?" } }));
     if (r.ok) { setPosition(r.position); return setState("done"); }
     setErrors(r.errors);
