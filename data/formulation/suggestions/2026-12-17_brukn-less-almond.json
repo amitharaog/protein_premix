@@ -1,0 +1,6 @@
+{"name": "BRUKN atta + brown sugar: less almond flour",
+ "note": "Founder, 17 Dec 2026: asked for less almond flour. Base is the founder's notebook recipe (yeast protein 12, Amulspray 8, almond 8, oat 6, cocoa 8, atta 5, powdered brown sugar 6, allulose-monkfruit 6, 55 ml water). Changes: almond flour 8->6, allulose-monkfruit 6->7, water 55->58 ml to keep it moist. Amulspray is an infant food: kitchen trials only, never in the product. Kitchen trial only; never public.",
+ "items": [{"id": "yeast_protein", "grams": 12}, {"id": "amulspray", "grams": 8}, {"id": "almond_flour", "grams": 6}, {"id": "oat_flour", "grams": 6},
+           {"id": "atta", "grams": 5}, {"id": "cocoa", "grams": 8}, {"id": "brown_sugar", "grams": 6}, {"id": "allulose_monk", "grams": 7},
+           {"id": "baking_powder", "grams": 1.5}, {"id": "baking_soda", "grams": 0.2}, {"id": "salt", "grams": 0.3}, {"id": "vanilla", "grams": 0.3}],
+ "liquid": {"id": "water", "ml": 58}}
